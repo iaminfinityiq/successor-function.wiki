@@ -1,0 +1,1 @@
+This wiki introduces you to the successor function and also Peano axioms!
